@@ -1,0 +1,3 @@
+﻿scope,band,n_trials,mean_erd_ers_percent,std_across_trial_channel_time
+all_valid_trials_all_classes,mu,200,43.58744785034532,274.8661420475973
+all_valid_trials_all_classes,beta,200,65.87685434488212,2386.023692243866

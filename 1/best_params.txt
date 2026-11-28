@@ -1,0 +1,8 @@
+Best Trial: 16
+Best Validation Loss: 1.32256004
+Best Epoch: 15
+
+Best Parameters:
+learning_rate: 0.00042308072708702833
+batch_size: 16
+weight_decay: 0.0037221430115723145

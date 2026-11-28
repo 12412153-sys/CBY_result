@@ -1,0 +1,16 @@
+﻿,value
+set_file,D:\共享控制offline\CBY\4\CBY.set
+csv_file,None
+sfreq,256.0
+n_eeg_channels,32
+filter,1.0-40.0 Hz
+reference,保持 .set 原参考，不进行重参考
+baseline_method,固定程序时序估算（无有效 CSV）
+baseline_duration_used_s,40.0
+epoch,-1.5 to 5.0 s
+mu_band_hz,"(8.0, 13.0)"
+beta_band_hz,"(13.0, 30.0)"
+n_retained_epochs,200
+run_assignment,相邻 MI Trigger 间隔 > 30.0 s 自动识别
+detected_run_count,5
+overall_analysis,"all retained epochs pooled by class, regardless of Run"

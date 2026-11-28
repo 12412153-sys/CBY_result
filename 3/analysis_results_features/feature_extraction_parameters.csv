@@ -1,0 +1,30 @@
+﻿,value
+set_file,D:\共享控制offline\CBY\3\CBY.set
+csv_file,None
+sfreq,256.0
+n_eeg_channels,32
+channel_names,"FP1, FP2, AF3, AF4, F7, F3, Fz, F4, F8, FC5, FC1, FC2, FC6, T7, C3, Cz, C4, T8, CP5, CP1, CP2, CP6, P7, P3, Pz, P4, P8, PO7, PO3, PO4, PO8, Oz"
+filter,1.0-40.0 Hz FIR
+reference,保持 .set 原参考，不进行重参考
+baseline_method,从新的第 1 个硬件 Trigger（原第 9 个）向前倒推 65.2 s
+ignored_initial_trigger_count,8
+new_first_trigger_original_ordinal,9
+new_first_trigger_code,1
+fallback_baseline_before_new_first_trigger_s,65.2
+baseline_used_seconds,40.0
+epoch,-1.5 to 5.0 s
+frequencies_hz,"4-35 Hz, step 1 Hz"
+n_cycles,frequency / 2
+mu_band_hz,"(8.0, 13.0)"
+beta_band_hz,"(13.0, 30.0)"
+feature_windows,"[('T1_0_1s', 0.0, 1.0), ('T2_1_2s', 1.0, 2.0), ('T3_2_3s', 2.0, 3.0)]"
+feature_order,"mu_T1_0_1s, mu_T2_1_2s, mu_T3_2_3s, beta_T1_0_1s, beta_T2_1_2s, beta_T3_2_3s"
+n_retained_trials,200
+X_shape,"(200, 32, 6)"
+X_flat_shape,"(200, 192)"
+run_assignment_method,相邻 MI Trigger 间隔 > 30.0 s 自动识别
+detected_run_count,5
+run_gap_threshold_seconds,30.0
+manual_run_start_indices,None
+tfr_batch_size,8
+erd_ers_formula,(P_task_band - P_baseline_band) / P_baseline_band * 100

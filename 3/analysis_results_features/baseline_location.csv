@@ -1,0 +1,15 @@
+﻿,value
+method,从新的第 1 个硬件 Trigger（原第 9 个）向前倒推 65.2 s
+ignored_initial_trigger_count,8
+original_trigger_ordinal_used_as_first,9
+new_first_trigger_code,1
+new_first_trigger_sample,34745
+csv_new_first_trigger_code,
+baseline_start_sample,20614
+baseline_end_sample,30854
+baseline_start_data_index,20614
+baseline_end_data_index,30854
+baseline_duration_s,40.0
+baseline_start_to_new_first_trigger_s,65.2
+baseline_start_raw_time_s,80.5234375
+baseline_end_raw_time_s,120.5234375

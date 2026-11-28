@@ -1,0 +1,12 @@
+﻿,value
+method,固定程序时序估算（无有效 CSV）
+first_cue_code,1
+first_cue_sample,35259
+baseline_start_sample,21128
+baseline_end_sample,31368
+baseline_start_data_index,21128
+baseline_end_data_index,31368
+baseline_duration_s,40.0
+baseline_start_to_first_cue_s,65.2
+baseline_start_raw_time_s,82.53125
+baseline_end_raw_time_s,122.53125

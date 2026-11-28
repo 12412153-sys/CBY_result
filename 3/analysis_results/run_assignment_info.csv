@@ -1,0 +1,7 @@
+﻿,value
+run_assignment_method,相邻 MI Trigger 间隔 > 30.0 s 自动识别
+detected_run_count,5
+effective_mi_trigger_count,200
+retained_epoch_count,200
+run_gap_threshold_seconds,30.0
+manual_run_start_indices,None

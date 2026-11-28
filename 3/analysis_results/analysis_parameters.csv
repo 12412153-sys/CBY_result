@@ -1,0 +1,19 @@
+﻿,value
+set_file,D:\共享控制offline\CBY\3\CBY.set
+csv_file,None
+sfreq,256.0
+n_eeg_channels,32
+filter,1.0-40.0 Hz
+reference,保持 .set 原参考，不进行重参考
+baseline_method,从新的第 1 个硬件 Trigger（原第 9 个）向前倒推 65.2 s
+ignored_initial_triggers,8
+new_first_trigger_original_ordinal,9
+fallback_baseline_before_new_first_trigger_s,65.2
+baseline_duration_used_s,40.0
+epoch,-1.5 to 5.0 s
+mu_band_hz,"(8.0, 13.0)"
+beta_band_hz,"(13.0, 30.0)"
+n_retained_epochs,200
+run_assignment,相邻 MI Trigger 间隔 > 30.0 s 自动识别
+detected_run_count,5
+overall_analysis,"all retained epochs pooled by class, regardless of Run"
